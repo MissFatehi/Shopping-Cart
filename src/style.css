@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+
+@theme{
+  --color-blue-text: #60a5fa;
+  --color-blue-btn: #3b82f6;
+  --color-red-btn: #7f1d1d;
+  --color-red-cross: #fca5a5;
+  --color-bg-body: #0f172a;
+ --color-bg-container : #1e293b;
+ --color-gray-text: #94a3b8;
+ --color-gray-light:  #64748b;
+
+ --font-family-brands: "system-ui, sans-serif";
+ --font-bold-text:"Font Awesome 7 Free";
+}

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>shopping-cart</title>
+  </head>
+  <body class="w-screen h-fit p-8 bg-bg-body flex flex-col justify-center items-center font-sans">
+    <div id="app" class="w-200 h-fit  flex flex-col gap-7.5 p-7.5 rounded-2xl bg-bg-container">
+      <header class="w-full h-15 pb-5 border-b-2 border-b-[#334155] ">
+       <span class="font-bold text-3xl text-blue-text">Shopping Cart</span>
+       <span id="items-center" class="text-[14px] text-gray-text"></span>
+      </header>
+      <main class="w-full h-fit flex flex-col justify-start items-center">
+        <section class="w-full h-25 flex flex-col gap-5 justify-center items-center text-gray-light hidden">
+          <i class="fa-solid fa-cart-shopping text-7xl font-extralight opacity-50 "></i>
+          <span class="text-2xl"> Your cart is empty</span>
+        </section>
+
+        <section class="w-full h-fit flex flex-col gap-5 ">
+          <div class="w-full p-5 flex justify-between items-center border border-[#334155] rounded-2xl bg-bg-body">
+            <div class="flex gap-5 items-center">
+              <div class="w-25 h-25 rounded-2xl overflow-hidden"> <img src="./public/headphone.jpg" class="w-full h-fullb "> </div>
+              <div>
+                 <p class="font-bold text-[18px] text-amber-50">Wireless Headphones</p> 
+                 <p class="font-normal text-[14px] text-gray-text">$99.99</p>
+                </div>
+            </div>
+            <div class="flex gap-8 items-center">
+              <div class="w-34 h-13 flex justify-between items-center p-2 border border-[#334155] rounded-md text-amber-50 text-center">
+                <button id="minus-btn" class="w-8 h-8 font-bold-text font-extrabold text-2xl bg-blue-btn rounded-md hover:bg-blue-700 transition duration-500 ease-in-out"><i class="fa-solid fa-minus"></i></button>
+                <p id="counter" class="font-bold text-xl">1</p>
+                <button id="plus-btn" class="w-8 h-8 font-bold-text font-extrabold text-xl bg-blue-btn rounded-md hover:bg-blue-700 transition duration-500 ease-in-out">+</button>
+              </div>
+              <div class="flex gap-5 items-center">
+                <p id="price" class="font-bold text-[18px] text-blue-text ">$99.99</p>
+                <button id="remove-btn" class="w-9 h-9 rounded-md bg-red-btn text-red-cross font-extrabold text-2xl hover:bg-red-800 transition-all duration-500 ease-in-out"><i class="fa-solid fa-xmark"></i></button>
+              </div>
+            </div>
+          </div>
+          
+           <div class="w-full p-5 flex justify-between items-center border border-[#334155] rounded-2xl bg-bg-body">
+            <div class="flex gap-5 items-center">
+              <div class="w-25 h-25 rounded-2xl overflow-hidden"> <img src="./public/whatch.jpg" class="w-full h-fullb "> </div>
+              <div>
+                 <p class="font-bold text-[18px] text-amber-50">Smart Watch</p> 
+                 <p class="font-normal text-[14px] text-gray-text">$199.99</p>
+                </div>
+            </div>
+            <div class="flex gap-8 items-center">
+              <div class="w-34 h-13 flex justify-between items-center p-2 border border-[#334155] rounded-md text-amber-50 text-center">
+                <button id="minus-btn" class="w-8 h-8 font-bold-text font-extrabold text-2xl bg-blue-btn rounded-md hover:bg-blue-700 transition duration-500 ease-in-out"><i class="fa-solid fa-minus"></i></button>
+                <p id="counter" class="font-bold text-xl">2</p>
+                <button id="plus-btn" class="w-8 h-8 font-bold-text font-extrabold text-xl bg-blue-btn rounded-md hover:bg-blue-700 transition duration-500 ease-in-out">+</button>
+              </div>
+              <div class="flex gap-5 items-center">
+                <p id="price" class="font-bold text-[18px] text-blue-text ">$399.98</p>
+                <button id="remove-btn" class="w-9 h-9 rounded-md bg-red-btn text-red-cross font-extrabold text-2xl hover:bg-red-800 transition-all duration-500 ease-in-out"><i class="fa-solid fa-xmark"></i></button>
+              </div>
+            </div>
+          </div>
+
+           <div class="w-full p-5 flex justify-between items-center border border-[#334155] rounded-2xl bg-bg-body">
+            <div class="flex gap-5 items-center">
+              <div class="w-25 h-25 rounded-2xl overflow-hidden"> <img src="./public/shoes.jpg" class="w-full h-fullb "> </div>
+              <div>
+                 <p class="font-bold text-[18px] text-amber-50">Shoes</p> 
+                 <p class="font-normal text-[14px] text-gray-text">$19.99</p>
+                </div>
+            </div>
+            <div class="flex gap-8 items-center">
+              <div class="w-34 h-13 flex justify-between items-center p-2 border border-[#334155] rounded-md text-amber-50 text-center">
+                <button id="minus-btn" class="w-8 h-8 font-bold-text font-extrabold text-2xl bg-blue-btn rounded-md hover:bg-blue-700 transition duration-500 ease-in-out"><i class="fa-solid fa-minus"></i></button>
+                <p id="counter" class="font-bold text-xl">1</p>
+                <button id="plus-btn" class="w-8 h-8 font-bold-text font-extrabold text-xl bg-blue-btn rounded-md hover:bg-blue-700 transition duration-500 ease-in-out">+</button>
+              </div>
+              <div class="flex gap-5 items-center">
+                <p id="price" class="font-bold text-[18px] text-blue-text ">$19.99</p>
+                <button id="remove-btn" class="w-9 h-9 rounded-md bg-red-btn text-red-cross font-extrabold text-2xl hover:bg-red-800 transition-all duration-500 ease-in-out"><i class="fa-solid fa-xmark"></i></button>
+              </div>
+            </div>
+          </div>
+ 
+        </section>
+      </main>
+
+      <footer class="w-full h-61 p-6 flex flex-col gap-4 border border-[#334155] rounded-2xl bg-bg-body">
+        <div class="flex flex-col gap-4 pb-4 border-b border-b-gray-600">
+          <div class="w-full flex justify-between items-center font-normal text-[18px] text-gray-text">
+            <p>Subtotal</p>
+            <p id="subtotal">$519.96</p>
+          </div>
+      <div class="w-full flex justify-between items-center font-normal text-[18px] text-gray-text">
+            <p>Shipping</p>
+            <p >$10.00</p>
+          </div>
+        </div>
+
+        <div class="w-full flex flex-col gap-4">
+          <div class="w-full flex justify-between items-center font-bold text-[20px] text-blue-text">
+            <p>Total</p>
+            <p id="totalAmount">00</p>
+          </div>
+          <button id=" checkout-btn" class="w-full h-fit p-3 rounded-md bg-blue-btn text-amber-50 text-[20px] font-bold hover:bg-blue-600 transition-all duration-500 ease-in-out">Checkout</button>
+        </div>
+      </footer>
+
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
